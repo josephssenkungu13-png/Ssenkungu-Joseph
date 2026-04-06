@@ -1,30 +1,25 @@
-# Ssenkungu Joseph 
+# Ssenkungu Joseph
 
-I'm a passionate technologist who believes in the power of data and intelligent 
-systems to solve real-world problems. My focus lies in **Machine Learning & AI**, 
-**Data Science**, and **Cloud Computing on AWS** — and I show up every day to 
-get better at all three.
-
----
-
-##  What I'm Into
-
--  **Machine Learning & AI** — Building systems that learn, predict, and adapt
--  **Data Science** — Finding patterns in data and turning them into decisions
--  **AWS Cloud Computing** — Deploying scalable, intelligent solutions in the cloud
+I build intelligent, data-driven solutions — combining **Machine Learning & AI**,
+**Data Science**, **AWS Cloud Computing**, and **Information & Data Security**
+to turn complex problems into clean, scalable, and secure outcomes. I'm driven
+by curiosity, grounded in practice, and always growing.
 
 ---
 
-##  Right Now
-  
-- Building personal ML and data science projects  
-- Open to collaborations and learning opportunities
+### What I Work With
+- 🤖 **ML & AI** — Designing models that learn and deliver real impact
+- 📊 **Data Science** — Extracting insight from noise, and clarity from complexity
+- ☁️ **AWS Cloud** — Scaling solutions reliably from local to cloud
+- 🔐 **Information & Data Security** — Building systems that are not just smart, but safe
 
 ---
 
-##  Tools & Technologies
+### 🛠️ Tools & Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -32,11 +27,11 @@ get better at all three.
 
 ---
 
-##  Let's Connect
-
-📧 josephssenkungu13@gmail.com  
-🌍 Kampala, Uganda 🇺🇬
+### 📈 GitHub Stats
+![Ssenkungu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
 
 ---
 
-*"Every dataset has a story — I'm here to tell it."*
+📧 josephssenkungu13@gmail.com &nbsp;|&nbsp; 🌍 Kampala, Uganda 🇺🇬
+
+*"Data is only as powerful as the mind interpreting it."*
